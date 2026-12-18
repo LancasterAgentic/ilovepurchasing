@@ -1,36 +1,51 @@
-# I Love Purchasing
+# I Love Purchasing — Open 312-ERP Purchasing Compatibility Directory
 
 [![Website: ilovepurchasing.com](https://img.shields.io/badge/Website-ilovepurchasing.com-1F513F)](https://ilovepurchasing.com)
 [![Pricing: Free under $5M/yr in POs](https://img.shields.io/badge/Pricing-Free%20under%20%245M%2Fyr%20in%20POs-16a34a)](https://ilovepurchasing.com/#pricing)
-[![Verified ERPs: 313 Auto-Setup](https://img.shields.io/badge/Verified%20ERPs-313%20Auto--Setup-2563eb)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
+[![Verified ERPs: 312 Auto-Setup](https://img.shields.io/badge/Verified%20ERPs-312%20Auto--Setup-2563eb)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
+[![Dataset: Parquet / CSV / JSON](https://img.shields.io/badge/Dataset-Parquet%20%7C%20CSV%20%7C%20JSON-C9941A)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.csv)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/LICENSE)
 
-> I Love Purchasing (by Lancaster Agentic LLC) connects 313 verified ERP and inventory systems to ChatGPT, Claude, Copilot, Town, and any MCP-compatible AI alongside a browser purchasing app so teams analyze stockout risk, review AI proposals, manage vendor lead times, and create or export purchase orders with per-person Read-Only or Read & Write permissions and zero stored business records.
+> I Love Purchasing (by Lancaster Agentic LLC) connects 312 verified ERP and inventory systems to ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside a browser purchasing workspace so purchasing teams analyze stockout risk, manage vendor lead times, review AI reorder proposals, and create or export purchase orders with per-person Read-Only or Read & Write permissions and zero stored business records.
 
-**Capabilities at a glance:** Live ERP inventory sync · Stockout risk, overstock & days-of-inventory forecasting · Vendor lead-time & volume-tier tracking · AI Proposal side panel · Direct PO creation (58 ERPs) or ready-to-import PO CSV/PDF export (255 ERPs) · Per-person `Off`, `Read-Only` (Blue), and `Read & Write` (Green) permissions · Unlimited teammates & AI agents.
+**Capabilities at a glance:** Live ERP inventory sync · Stockout risk, overstock & days-of-inventory forecasting · Vendor lead-time & volume-tier tracking · AI Proposal side panel · Direct PO creation (58 ERPs) or ready-to-import PO CSV/PDF export (254 ERPs) · Per-person `Off`, `Read-Only` (Blue), and `Read & Write` (Green) permissions · Unlimited teammates & AI agents · Free under $5M/yr in annual POs.
 
 ---
 
-## Quick Links
+## Quick Links & Open Dataset Files
 
 - **Website & Interactive Demo:** [https://ilovepurchasing.com](https://ilovepurchasing.com)
 - **Web App:** [https://app.ilovepurchasing.com](https://app.ilovepurchasing.com)
-- **Verified Auto-Setup ERP Catalog (313 Systems):** [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
-- **Security Policy & Architecture:** [`SECURITY.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/SECURITY.md) · [`docs/security.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/security.md) · [ilovepurchasing.com/security](https://ilovepurchasing.com/security)
-- **Data Processing Addendum (DPA):** [`docs/dpa.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/dpa.md) · [ilovepurchasing.com/dpa](https://ilovepurchasing.com/dpa)
-- **Subprocessors:** [`docs/subprocessors.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/subprocessors.md) · [ilovepurchasing.com/subprocessors](https://ilovepurchasing.com/subprocessors)
-- **Legal & Trust:** [Terms of Service](https://ilovepurchasing.com/terms) · [Privacy Policy](https://ilovepurchasing.com/privacy) · [Acceptable Use Policy](https://ilovepurchasing.com/aup) · [security.txt](https://ilovepurchasing.com/.well-known/security.txt)
+- **Full 312-ERP Compatibility Directory:** [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
+- **Open Structured Dataset (CC0-1.0, Updated 2026-12-18):**
+  - [`data/erp-purchasing-compatibility-312.parquet`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.parquet) (Apache Parquet, typed schema)
+  - [`data/erp-purchasing-compatibility-312.csv`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.csv) (UTF-8 CSV, 312 rows)
+  - [`data/erp-purchasing-compatibility-312.json`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.json) (JSON with schema & counts)
+- **Security, DPA & Subprocessors:** [`SECURITY.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/SECURITY.md) · [`docs/security.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/security.md) · [`docs/dpa.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/dpa.md) · [`docs/subprocessors.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/subprocessors.md)
+- **Legal & Trust:** [Security](https://ilovepurchasing.com/security) · [Terms of Service](https://ilovepurchasing.com/terms) · [Privacy Policy](https://ilovepurchasing.com/privacy) · [DPA](https://ilovepurchasing.com/dpa) · [Subprocessors](https://ilovepurchasing.com/subprocessors) · [security.txt](https://ilovepurchasing.com/.well-known/security.txt)
 - **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`) · Support: [support@ilovepurchasing.com](mailto:support@ilovepurchasing.com)
 
 ---
 
-## What I Love Purchasing Does
+## Verified Auto-Setup ERP & Inventory Systems (312 Systems Across 11 Verticals)
 
-I Love Purchasing pairs a dedicated browser purchasing workspace (`app.ilovepurchasing.com`) with native Model Context Protocol (MCP) connectivity for your existing AI assistants. Purchasing teams connect their current ERP, accounting, warehouse, manufacturing, or ecommerce inventory system using their own OAuth sign-in or API keys—without replacing their ERP.
+I Love Purchasing supports **312 verified commercial auto-setup ERP and inventory connectors** (**47** Tier 0 built connectors, **13** Tier 1 verified direct-PO APIs, and **252** Tier 2A verified read-sync + PO CSV/PDF export connectors):
 
-1. **Connect your ERP in seconds or minutes:** Link QuickBooks Online, NetSuite, Acumatica, Odoo, Microsoft Dynamics 365 Business Central, Zoho Inventory, Zoho Books, Unleashed, Shopify, Xero, Cin7 Core, Katana, inFlow Inventory, and 300 more verified auto-setup systems.
-2. **Work inside your AI assistant or browser app:** Ask ChatGPT, Claude, Microsoft Copilot, Town, Cursor, Gemini, or any MCP-compatible AI to analyze low-stock SKUs, factor in vendor lead times and open purchase orders, and build reorder proposals—or inspect every item visually in the browser purchasing workspace.
-3. **Create or export purchase orders with human review:** Generate purchase orders directly inside 58 native-PO systems (or export ready-to-import CSV/PDF POs across 255 additional read-sync systems) after buyer review.
+| Vertical | Verified Systems | Representative Verified Systems |
+|---|---:|---|
+| [**Ecommerce & Omnichannel**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/ecommerce-omnichannel.md) | 111 | Shopify, WooCommerce, BigCommerce, Magento, Descartes Sellercloud, Linnworks, Brightpearl |
+| [**ERP & Wholesale Distribution**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/erp-wholesale-distribution.md) | 60 | QuickBooks Online, Oracle NetSuite, Acumatica, Odoo, Microsoft Dynamics 365 Business Central, Zoho Inventory, Zoho Books, Xero, Sage Intacct, Unleashed Software, Cin7 Core, inFlow Inventory |
+| [**Manufacturing & MRP**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/manufacturing-mrp.md) | 34 | Katana, ERPNext, MRPeasy, Cetec ERP, InvenTree, Epicor Kinetic, Infor CloudSuite Industrial |
+| [**Warehouse, WMS & 3PL**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/warehouse-wms-3pl.md) | 29 | ShipHero, Ordoro, SKULabs, Veeqo, Flxpoint, Mintsoft, Zenventory |
+| [**Retail & POS**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/retail-pos.md) | 20 | Square, Lightspeed Retail (X-Series & R-Series), Heartland Retail, Epos Now, Loyverse POS |
+| [**Field Service, MRO & CMMS Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/field-service-mro-cmms-parts.md) | 19 | Limble CMMS, MaintainX, UpKeep CMMS, RepairDesk, MyGadgetRepairs, Zuper |
+| [**Food, Beverage & Restaurant Inventory**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/food-beverage-restaurant-inventory.md) | 12 | Infor CloudSuite Food & Beverage, Apicbase, Clover Restaurant POS, Cropster, Caterflow |
+| [**Automotive, Fleet & Shop Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/automotive-fleet-shop-parts.md) | 10 | Fleetio, Fullbay, Tire Base, autoGMS, Dealersway |
+| [**Specialty Vertical Supply (Apparel, Print, Cannabis, Rental)**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/specialty-vertical-supply.md) | 8 | Current RMS, Booqable, commonsku, PrintNow, Flourish Software |
+| [**Construction & Building Supply**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/construction-building-supply.md) | 6 | DMSi Agility, Knowify, Contractor Commerce, DeckBuild, QR-Inventory |
+| [**Agriculture & Equipment**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/agriculture-equipment.md) | 3 | Agvance, Local Line, Vinsight |
+
+Browse the complete table in [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md) or click any vertical above to inspect per-ERP purchasing pages and guides.
 
 ---
 
@@ -38,55 +53,17 @@ I Love Purchasing pairs a dedicated browser purchasing workspace (`app.ilovepurc
 
 | Plan | Eligibility | Price | What's Included |
 |---|---|---|---|
-| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Copilot, Town & any MCP AI · Live ERP inventory analysis & PO creation/export · Per-person permissions · Zero stored business records |
+| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Microsoft Copilot, Town & any MCP AI · Live ERP inventory analysis & PO creation/export · Per-person permissions · Zero stored business records |
 | **Over $5M/yr** | Businesses with **over $5M** in yearly purchase orders | **14-day full-access free trial** (no credit card required), with option to purchase a **one-time lifetime license** | Everything in Free · Direct onboarding & custom ERP support · Workflow customizations to match your exact purchasing process |
-
-Subject to reasonable technical fair-use limits and our [Terms of Service](https://ilovepurchasing.com/terms). Accounts are never auto-billed without affirmative opt-in.
-
----
-
-## Supported AI Assistants
-
-I Love Purchasing works with the AI tools your team already uses over remote Streamable HTTP MCP and OAuth 2.1:
-
-- **ChatGPT**
-- **Claude** (Claude.ai, Claude Desktop, Claude Code)
-- **Microsoft Copilot**
-- **Town**
-- **Google Gemini**, **Perplexity**, **Cursor**, **VS Code**, **Windsurf**, and any MCP-compatible AI client
 
 ---
 
 ## Security, Privacy & Per-Person Permissions
 
-- **Per-person permissions:** Workspace administrators configure access individually per teammate as **Off**, **Read-Only** (Blue), or **Read & Write** (Green)—so warehouse staff, finance, or junior buyers can run view-only reorder analysis while purchase order creation stays restricted to authorized buyers.
-- **Zero stored business records:** I Love Purchasing processes ERP inventory, vendor, and purchase order views transiently without keeping permanent shadow databases of customer business records, never sells customer data, and never trains machine-learning models on customer records.
-- **Encrypted credentials:** Bring-your-own OAuth tokens and API keys are envelope-encrypted at rest (AES-256) in your isolated workspace vault and transmitted strictly over TLS. Disconnect any ERP or rotate credentials at any time.
-- **Honest compliance scope:** Lancaster Agentic LLC does **not** claim SOC 2, ISO 27001, HIPAA, or PCI-DSS certifications for I Love Purchasing and does **not** execute Business Associate Agreements (BAAs). Do not connect clinical EHR systems or transmit Protected Health Information (PHI), payment card numbers (PAN/CVV), or government-issued ID numbers.
-
-Full documentation: [`SECURITY.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/SECURITY.md) · [`docs/security.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/security.md) · [`docs/dpa.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/dpa.md) · [`docs/subprocessors.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/subprocessors.md).
-
----
-
-## Verified Auto-Setup ERP & Inventory Systems (313 Systems)
-
-I Love Purchasing currently supports **313 verified commercial auto-setup ERP and inventory connectors** (**47** Tier 0 built connectors, **13** Tier 1 verified direct-PO APIs, and **253** Tier 2A verified read-sync + PO CSV/PDF export connectors):
-
-| Vertical | Verified Systems | Representative Verified Systems |
-|---|---:|---|
-| **ERP & Wholesale Distribution** | 60 | QuickBooks Online, Oracle NetSuite, Acumatica, Odoo, Microsoft Dynamics 365 Business Central, Zoho Inventory, Zoho Books, Xero, Sage Intacct, Unleashed Software, Cin7 Core, inFlow Inventory |
-| **Ecommerce & Omnichannel** | 112 | Shopify, WooCommerce, BigCommerce, Magento, Descartes Sellercloud, Linnworks, Brightpearl |
-| **Manufacturing & MRP** | 34 | Katana, ERPNext, MRPeasy, Cetec ERP, InvenTree, Epicor Kinetic, Infor CloudSuite Industrial |
-| **Warehouse, WMS & 3PL** | 29 | ShipHero, Ordoro, SKULabs, Veeqo, Flxpoint, Mintsoft, Zenventory |
-| **Retail & POS** | 20 | Square, Lightspeed Retail (X-Series & R-Series), Heartland Retail, Epos Now, Loyverse POS |
-| **Field Service, MRO & CMMS Parts** | 19 | Limble CMMS, MaintainX, UpKeep CMMS, RepairDesk, MyGadgetRepairs, Zuper |
-| **Food, Beverage & Restaurant Inventory** | 12 | Infor CloudSuite Food & Beverage, Apicbase, Clover Restaurant POS, Cropster, Caterflow |
-| **Automotive, Fleet & Shop Parts** | 10 | Fleetio, Fullbay, Tire Base, autoGMS, Dealersway |
-| **Specialty Vertical Supply** | 8 | Current RMS, Booqable, commonsku, PrintNow, Flourish Software |
-| **Construction & Building Supply** | 6 | DMSi Agility, Knowify, Contractor Commerce, DeckBuild, QR-Inventory |
-| **Agriculture & Equipment** | 3 | Agvance, Local Line, Vinsight |
-
-Browse the complete table of all **313 verified systems** with tier, purchase order mode, authentication method, and per-ERP guides in [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md).
+- **Per-person permissions:** Workspace admins assign access individually per teammate as **Off**, **Read-Only** (Blue), or **Read & Write** (Green)—so warehouse staff, finance, or junior buyers can run view-only reorder analysis while PO creation stays restricted to authorized buyers.
+- **Zero stored business records:** ERP inventory, vendor, and purchase order views run transiently without permanent shadow databases of customer business records, with zero data resale and zero AI model training on customer data.
+- **Encrypted credentials:** Bring-your-own OAuth tokens and API keys are envelope-encrypted at rest (AES-256) in an isolated workspace vault and transmitted strictly over TLS.
+- **Honest compliance scope:** Lancaster Agentic LLC does **not** claim SOC 2, ISO 27001, HIPAA, or PCI-DSS certifications for I Love Purchasing and does **not** execute Business Associate Agreements (BAAs). Clinical healthcare/EHR systems and PHI are strictly excluded.
 
 ---
 

@@ -1,6 +1,6 @@
-# Supported ERPs & Inventory Systems (313 Verified Auto-Setup Connectors)
+# Supported ERPs & Inventory Systems (312 Verified Auto-Setup Connectors)
 
-> I Love Purchasing (by Lancaster Agentic LLC) supports 313 verified commercial auto-setup ERP, accounting, manufacturing, warehouse, retail, and ecommerce inventory connectors for ChatGPT, Claude, Copilot, Town, and any MCP-compatible AI alongside our browser purchasing app.
+> I Love Purchasing (by Lancaster Agentic LLC) supports 312 verified commercial auto-setup ERP, accounting, manufacturing, warehouse, retail, and ecommerce inventory connectors for ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside our browser purchasing workspace.
 
 > **Independent Integration Notice:** I Love Purchasing is an independent third-party service operated by **Lancaster Agentic LLC** and is not affiliated with, endorsed by, or sponsored by any listed software vendor. All product names and trademarks belong to their respective owners. Brand owners requesting listing removal or updates may email [legal@lancasteragentic.com](mailto:legal@lancasteragentic.com) (24-48h turnaround).
 
@@ -10,91 +10,26 @@
 |---|---:|---|
 | **Tier 0 — Built Connectors** | 47 | Production-built inventory sync, forecasting, and PO workflows (45 direct PO creation + 2 PO CSV/PDF export) |
 | **Tier 1 — Verified Direct PO APIs** | 13 | Live verified public API supporting inventory sync and direct purchase order writes |
-| **Tier 2A — Verified Read-Sync + PO Export** | 253 | Live verified public API for inventory/sales/vendor read-sync with ready-to-import PO CSV & PDF export |
-| **Total Verified Auto-Setup Systems** | **313** | **58 direct PO creation + 255 read-sync & PO export** (commercial inventory & purchasing systems only; clinical healthcare systems excluded) |
+| **Tier 2A — Verified Read-Sync + PO Export** | 252 | Live verified public API for inventory/sales/vendor read-sync with ready-to-import PO CSV & PDF export |
+| **Total Verified Auto-Setup Systems** | **312** | **58 direct PO creation + 254 read-sync & PO export** (commercial inventory & purchasing systems only; clinical healthcare systems excluded) |
 
-Need a commercial ERP or inventory system not listed below? Request a custom connector evaluation at [ilovepurchasing.com](https://ilovepurchasing.com/#request-app) or email [support@ilovepurchasing.com](mailto:support@ilovepurchasing.com).
+Machine-readable exports: [`data/erp-purchasing-compatibility-312.parquet`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.parquet) · [`data/erp-purchasing-compatibility-312.csv`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.csv) · [`data/erp-purchasing-compatibility-312.json`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.json)
 
 ## Browse by Vertical
 
-| Vertical | Verified Systems | Jump to Section |
+| Vertical | Verified Systems | Vertical Hub |
 |---|---:|---|
-| ERP & Wholesale Distribution | 60 | [ERP & Wholesale Distribution](#erp-wholesale-distribution) |
-| Ecommerce & Omnichannel | 112 | [Ecommerce & Omnichannel](#ecommerce-omnichannel) |
-| Manufacturing & MRP | 34 | [Manufacturing & MRP](#manufacturing-mrp) |
-| Warehouse, WMS & 3PL | 29 | [Warehouse, WMS & 3PL](#warehouse-wms-3pl) |
-| Retail & POS | 20 | [Retail & POS](#retail-pos) |
-| Field Service, MRO & CMMS Parts | 19 | [Field Service, MRO & CMMS Parts](#field-service-mro-cmms-parts) |
-| Food, Beverage & Restaurant Inventory | 12 | [Food, Beverage & Restaurant Inventory](#food-beverage-restaurant-inventory) |
-| Automotive, Fleet & Shop Parts | 10 | [Automotive, Fleet & Shop Parts](#automotive-fleet-shop-parts) |
-| Specialty Vertical Supply (Apparel, Print, Cannabis, Rental) | 8 | [Specialty Vertical Supply (Apparel, Print, Cannabis, Rental)](#specialty-vertical-supply-apparel-print-cannabis-rental) |
-| Construction & Building Supply | 6 | [Construction & Building Supply](#construction-building-supply) |
-| Agriculture & Equipment | 3 | [Agriculture & Equipment](#agriculture-equipment) |
-
-## ERP & Wholesale Distribution
-
-| Software | Tier | Purchase Order Mode | Auth | Purchasing Page | How-To Guide |
-|---|---|---|---|---|---|
-| Acumatica | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/acumatica) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-acumatica) |
-| BoxHero | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/boxhero) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-boxhero) |
-| Cin7 Core | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cin7-core-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cin7-core-inventory) |
-| Cin7 Omni | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cin7-omni) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cin7-omni) |
-| Dolibarr ERP | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/dolibarr) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-dolibarr) |
-| Holded | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/holded) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-holded) |
-| inFlow Inventory | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/inflow-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-inflow-inventory) |
-| Megaventory | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/megaventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-megaventory) |
-| Microsoft Dynamics 365 Business Central | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/business-central) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-business-central) |
-| Odoo | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/odoo) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-odoo) |
-| Order Time | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/order-time) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-order-time) |
-| QuickBooks Desktop | Tier 0 | Direct PO Creation (Built) | Concierge | [Overview](https://ilovepurchasing.com/purchasing/quickbooks-desktop) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-quickbooks-desktop) |
-| QuickBooks Online | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/quickbooks-online) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-quickbooks-online) |
-| SOS Inventory | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/sos-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sos-inventory) |
-| Unleashed Software | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/unleashed) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-unleashed) |
-| Zoho Books | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/zoho-books) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zoho-books) |
-| Zoho Inventory | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/zoho-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zoho-inventory) |
-| Xero | Tier 1 | Direct PO Creation (API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/xero) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-xero) |
-| 1C | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/1c-enterprise) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-1c-enterprise) |
-| Admintotal | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/admintotal) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-admintotal) |
-| Bunto | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/bunto) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-bunto) |
-| Campodato | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/campodato) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-campodato) |
-| CloudOnex | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cloudonex) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cloudonex) |
-| DistributorCentral | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/distributorcentral) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-distributorcentral) |
-| Fakturoid | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fakturoid) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fakturoid) |
-| Fawtar | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fawtar) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fawtar) |
-| Fortnox | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fortnox) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fortnox) |
-| FoxManager | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/foxmanager) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-foxmanager) |
-| GESIO | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/gesio) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-gesio) |
-| Inventrackr | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/inventrackr) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-inventrackr) |
-| InvyMate | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/invymate) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-invymate) |
-| Konrad Office | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/konrad-office) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-konrad-office) |
-| LodDepot | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/loddepot) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-loddepot) |
-| ManagerPlus | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/managerplus) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-managerplus) |
-| Microsoft Dynamics 365 Finance & Operations | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/dynamics-365-finance-operations) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-dynamics-365-finance-operations) |
-| MOBU | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/mobu) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-mobu) |
-| MyleApp | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/myleapp) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-myleapp) |
-| MYOB | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/myob) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-myob) |
-| OneYukti | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/oneyukti) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-oneyukti) |
-| Oracle NetSuite | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/netsuite) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-netsuite) |
-| orgaMAX | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/orgamax) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-orgamax) |
-| PayTraq | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/paytraq) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-paytraq) |
-| PIMICS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/pimics) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-pimics) |
-| PPWR Connect | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ppwr-connect) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ppwr-connect) |
-| Procurify | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/procurify) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-procurify) |
-| PROIGN | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/proign) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-proign) |
-| Renaska | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/renaska) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-renaska) |
-| RentalTrax | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/rentaltrax) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-rentaltrax) |
-| Reybex | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/reybex) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-reybex) |
-| RFQMind | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/rfqmind) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-rfqmind) |
-| Sage Intacct | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/sage-intacct) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sage-intacct) |
-| Silosset | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/silosset) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-silosset) |
-| Simplebks | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/simplebks) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-simplebks) |
-| SpireStock | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/spirestock) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-spirestock) |
-| Sunventory | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/sunventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sunventory) |
-| TicariOS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ticarios) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ticarios) |
-| Tooltagger | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tooltagger) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tooltagger) |
-| Traede | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/traede) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-traede) |
-| Uphance | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/uphance) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-uphance) |
-| Wiise | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/wiise) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-wiise) |
+| Ecommerce & Omnichannel | 111 | [`verticals/ecommerce-omnichannel.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/ecommerce-omnichannel.md) |
+| ERP & Wholesale Distribution | 60 | [`verticals/erp-wholesale-distribution.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/erp-wholesale-distribution.md) |
+| Manufacturing & MRP | 34 | [`verticals/manufacturing-mrp.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/manufacturing-mrp.md) |
+| Warehouse, WMS & 3PL | 29 | [`verticals/warehouse-wms-3pl.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/warehouse-wms-3pl.md) |
+| Retail & POS | 20 | [`verticals/retail-pos.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/retail-pos.md) |
+| Field Service, MRO & CMMS Parts | 19 | [`verticals/field-service-mro-cmms-parts.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/field-service-mro-cmms-parts.md) |
+| Food, Beverage & Restaurant Inventory | 12 | [`verticals/food-beverage-restaurant-inventory.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/food-beverage-restaurant-inventory.md) |
+| Automotive, Fleet & Shop Parts | 10 | [`verticals/automotive-fleet-shop-parts.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/automotive-fleet-shop-parts.md) |
+| Specialty Vertical Supply (Apparel, Print, Cannabis, Rental) | 8 | [`verticals/specialty-vertical-supply.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/specialty-vertical-supply.md) |
+| Construction & Building Supply | 6 | [`verticals/construction-building-supply.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/construction-building-supply.md) |
+| Agriculture & Equipment | 3 | [`verticals/agriculture-equipment.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/agriculture-equipment.md) |
 
 ## Ecommerce & Omnichannel
 
@@ -102,11 +37,11 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 |---|---|---|---|---|---|
 | Descartes Sellercloud | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/sellercloud) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sellercloud) |
 | Linnworks | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/linnworks) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-linnworks) |
-| Shopify | Tier 0 | PO CSV/PDF Export (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/shopify) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-shopify) |
-| Cubbo Fulfillment | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cubbo-fulfillment) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cubbo-fulfillment) |
-| Simple RFID | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/simple-rfid) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-simple-rfid) |
-| Stockra | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/stockra) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-stockra) |
-| Stockroom | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/stockroom) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-stockroom) |
+| Shopify | Tier 0 | Read-Sync + PO CSV/PDF Export (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/shopify) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-shopify) |
+| Cubbo Fulfillment | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cubbo-fulfillment) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cubbo-fulfillment) |
+| Simple RFID | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/simple-rfid) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-simple-rfid) |
+| Stockra | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/stockra) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-stockra) |
+| Stockroom | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/stockroom) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-stockroom) |
 | 3POS Kassensystem | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/3pos) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-3pos) |
 | AmeriCommerce | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/americommerce) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-americommerce) |
 | Bagisto | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/bagisto) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-bagisto) |
@@ -154,7 +89,6 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | Mystore.no | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/mystore) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-mystore) |
 | NavyFlame | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/navyflame) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-navyflame) |
 | Nembol | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/nembol) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-nembol) |
-| NIOPOS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/niopos) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-niopos) |
 | nocnoc | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/nocnoc) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-nocnoc) |
 | OneCart | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/onecart) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-onecart) |
 | Ordavia | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ordavia) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ordavia) |
@@ -213,6 +147,71 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | Zetpy Inventory | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/zetpy) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zetpy) |
 | Zinc | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/zinc) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zinc) |
 
+## ERP & Wholesale Distribution
+
+| Software | Tier | Purchase Order Mode | Auth | Purchasing Page | How-To Guide |
+|---|---|---|---|---|---|
+| Acumatica | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/acumatica) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-acumatica) |
+| BoxHero | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/boxhero) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-boxhero) |
+| Cin7 Core | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cin7-core-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cin7-core-inventory) |
+| Cin7 Omni | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cin7-omni) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cin7-omni) |
+| Dolibarr ERP | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/dolibarr) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-dolibarr) |
+| Holded | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/holded) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-holded) |
+| inFlow Inventory | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/inflow-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-inflow-inventory) |
+| Megaventory | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/megaventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-megaventory) |
+| Microsoft Dynamics 365 Business Central | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/business-central) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-business-central) |
+| Odoo | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/odoo) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-odoo) |
+| Order Time | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/order-time) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-order-time) |
+| QuickBooks Desktop | Tier 0 | Direct PO Creation (Built) | Concierge | [Overview](https://ilovepurchasing.com/purchasing/quickbooks-desktop) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-quickbooks-desktop) |
+| QuickBooks Online | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/quickbooks-online) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-quickbooks-online) |
+| SOS Inventory | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/sos-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sos-inventory) |
+| Unleashed Software | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/unleashed) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-unleashed) |
+| Zoho Books | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/zoho-books) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zoho-books) |
+| Zoho Inventory | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/zoho-inventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zoho-inventory) |
+| Xero | Tier 1 | Direct PO Creation (Verified API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/xero) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-xero) |
+| 1C | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/1c-enterprise) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-1c-enterprise) |
+| Admintotal | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/admintotal) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-admintotal) |
+| Bunto | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/bunto) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-bunto) |
+| Campodato | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/campodato) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-campodato) |
+| CloudOnex | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cloudonex) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cloudonex) |
+| DistributorCentral | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/distributorcentral) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-distributorcentral) |
+| Fakturoid | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fakturoid) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fakturoid) |
+| Fawtar | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fawtar) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fawtar) |
+| Fortnox | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fortnox) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fortnox) |
+| FoxManager | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/foxmanager) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-foxmanager) |
+| GESIO | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/gesio) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-gesio) |
+| Inventrackr | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/inventrackr) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-inventrackr) |
+| InvyMate | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/invymate) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-invymate) |
+| Konrad Office | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/konrad-office) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-konrad-office) |
+| LodDepot | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/loddepot) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-loddepot) |
+| ManagerPlus | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/managerplus) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-managerplus) |
+| Microsoft Dynamics 365 Finance & Operations | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/dynamics-365-finance-operations) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-dynamics-365-finance-operations) |
+| MOBU | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/mobu) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-mobu) |
+| MyleApp | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/myleapp) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-myleapp) |
+| MYOB | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/myob) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-myob) |
+| OneYukti | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/oneyukti) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-oneyukti) |
+| Oracle NetSuite | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/netsuite) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-netsuite) |
+| orgaMAX | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/orgamax) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-orgamax) |
+| PayTraq | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/paytraq) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-paytraq) |
+| PIMICS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/pimics) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-pimics) |
+| PPWR Connect | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ppwr-connect) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ppwr-connect) |
+| Procurify | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/procurify) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-procurify) |
+| PROIGN | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/proign) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-proign) |
+| Renaska | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/renaska) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-renaska) |
+| RentalTrax | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/rentaltrax) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-rentaltrax) |
+| Reybex | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/reybex) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-reybex) |
+| RFQMind | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/rfqmind) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-rfqmind) |
+| Sage Intacct | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/sage-intacct) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sage-intacct) |
+| Silosset | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/silosset) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-silosset) |
+| Simplebks | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/simplebks) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-simplebks) |
+| SpireStock | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/spirestock) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-spirestock) |
+| Sunventory | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/sunventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-sunventory) |
+| TicariOS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ticarios) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ticarios) |
+| Tooltagger | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tooltagger) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tooltagger) |
+| Traede | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/traede) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-traede) |
+| Uphance | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/uphance) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-uphance) |
+| Wiise | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/wiise) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-wiise) |
+
 ## Manufacturing & MRP
 
 | Software | Tier | Purchase Order Mode | Auth | Purchasing Page | How-To Guide |
@@ -222,10 +221,10 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | InvenTree | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/inventree) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-inventree) |
 | Katana | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/katana) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-katana) |
 | MRPeasy | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/mrpeasy) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-mrpeasy) |
-| Fiddle | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fiddle) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fiddle) |
-| Frostbyte Pro | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/frostbyte-pro) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-frostbyte-pro) |
-| Infor CloudSuite Industrial | Tier 1 | Direct PO Creation (API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/infor-cloudsuite-industrial) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-infor-cloudsuite-industrial) |
-| Tracktile | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tracktile) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tracktile) |
+| Fiddle | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fiddle) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fiddle) |
+| Frostbyte Pro | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/frostbyte-pro) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-frostbyte-pro) |
+| Infor CloudSuite Industrial | Tier 1 | Direct PO Creation (Verified API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/infor-cloudsuite-industrial) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-infor-cloudsuite-industrial) |
+| Tracktile | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tracktile) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tracktile) |
 | 888 Wholesale | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/888-wholesale) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-888-wholesale) |
 | Batch Relay | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/batch-relay) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-batch-relay) |
 | Brightpearl (Sage) | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/brightpearl) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-brightpearl) |
@@ -263,7 +262,7 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | SKULabs | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/skulabs) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-skulabs) |
 | Veeqo | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/veeqo) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-veeqo) |
 | Zenventory | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/zenventory) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-zenventory) |
-| WooliiPorter | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/wooliiporter) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-wooliiporter) |
+| WooliiPorter | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/wooliiporter) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-wooliiporter) |
 | Cargo-Planner | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cargo-planner) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cargo-planner) |
 | Docklify | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/docklify) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-docklify) |
 | Easy3PL | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/easy3pl) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-easy3pl) |
@@ -295,8 +294,8 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | Lightspeed Retail (R-Series) | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/lightspeed-r-series) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-lightspeed-r-series) |
 | Lightspeed Retail (X-Series) | Tier 0 | Direct PO Creation (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/lightspeed-retail) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-lightspeed-retail) |
 | Loyverse POS | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/loyverse) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-loyverse) |
-| Square | Tier 0 | PO CSV/PDF Export (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/square) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-square) |
-| VibePOS | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/vibepos) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-vibepos) |
+| Square | Tier 0 | Read-Sync + PO CSV/PDF Export (Built) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/square) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-square) |
+| VibePOS | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/vibepos) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-vibepos) |
 | Billbee | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/billbee) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-billbee) |
 | BrandLovers Marketplace | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/brandlovers) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-brandlovers) |
 | Cemac POS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/cemac-pos) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-cemac-pos) |
@@ -339,7 +338,7 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 
 | Software | Tier | Purchase Order Mode | Auth | Purchasing Page | How-To Guide |
 |---|---|---|---|---|---|
-| Infor CloudSuite Food & Beverage | Tier 1 | Direct PO Creation (API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/infor-cloudsuite-food-beverage) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-infor-cloudsuite-food-beverage) |
+| Infor CloudSuite Food & Beverage | Tier 1 | Direct PO Creation (Verified API) | OAuth | [Overview](https://ilovepurchasing.com/purchasing/infor-cloudsuite-food-beverage) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-infor-cloudsuite-food-beverage) |
 | Apicbase | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/apicbase) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-apicbase) |
 | BatchBoost | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/batchboost) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-batchboost) |
 | Caterflow | Tier 2A | Read-Sync + PO CSV/PDF Export | OAuth | [Overview](https://ilovepurchasing.com/purchasing/caterflow) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-caterflow) |
@@ -357,7 +356,7 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | Software | Tier | Purchase Order Mode | Auth | Purchasing Page | How-To Guide |
 |---|---|---|---|---|---|
 | Fleetio | Tier 0 | Direct PO Creation (Built) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/fleetio) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-fleetio) |
-| Tire Base | Tier 1 | Direct PO Creation (API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tire-base) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tire-base) |
+| Tire Base | Tier 1 | Direct PO Creation (Verified API) | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/tire-base) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-tire-base) |
 | Ari | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/ari) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-ari) |
 | autoGMS | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/autogms) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-autogms) |
 | Dealersway | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/dealersway) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-dealersway) |
@@ -398,7 +397,3 @@ Need a commercial ERP or inventory system not listed below? Request a custom con
 | Agvance | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/agvance) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-agvance) |
 | Local Line | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/local-line) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-local-line) |
 | Vinsight | Tier 2A | Read-Sync + PO CSV/PDF Export | API Key / Basic | [Overview](https://ilovepurchasing.com/purchasing/vinsight) | [Guide](https://ilovepurchasing.com/how-to-run-purchasing-in-vinsight) |
-
----
-
-**Legal Entity:** Lancaster Agentic LLC (Florida, USA) · **Support:** [support@ilovepurchasing.com](mailto:support@ilovepurchasing.com) · **Security:** [docs/security.md](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/security.md) · **Vendor Listing Removal (24-48h):** [legal@lancasteragentic.com](mailto:legal@lancasteragentic.com)
