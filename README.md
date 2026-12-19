@@ -1,14 +1,14 @@
-# I Love Purchasing — Open 312-ERP Purchasing Compatibility Directory
+# I Love Purchasing — Open 79 Native-PO ERP Purchasing Compatibility Directory
 
 [![Website: ilovepurchasing.com](https://img.shields.io/badge/Website-ilovepurchasing.com-1F513F)](https://ilovepurchasing.com)
 [![Pricing: Free under $5M/yr in POs](https://img.shields.io/badge/Pricing-Free%20under%20%245M%2Fyr%20in%20POs-16a34a)](https://ilovepurchasing.com/#pricing)
-[![Verified ERPs: 312 Auto-Setup](https://img.shields.io/badge/Verified%20ERPs-312%20Auto--Setup-2563eb)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
-[![Dataset: Parquet / CSV / JSON](https://img.shields.io/badge/Dataset-Parquet%20%7C%20CSV%20%7C%20JSON-C9941A)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.csv)
+[![Verified ERPs: 79 Native-PO](https://img.shields.io/badge/Verified%20ERPs-79%20Native--PO-2563eb)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
+[![Dataset: Parquet / CSV / JSON](https://img.shields.io/badge/Dataset-Parquet%20%7C%20CSV%20%7C%20JSON-C9941A)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-79.csv)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/LICENSE)
 
-> I Love Purchasing (by Lancaster Agentic LLC) connects 312 verified ERP and inventory systems to ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside a browser purchasing workspace so purchasing teams analyze stockout risk, manage vendor lead times, review AI reorder proposals, and create or export purchase orders with per-person Read-Only or Read & Write permissions and zero stored business records.
+> I Love Purchasing (by Lancaster Agentic LLC) connects **79 verified Native-PO ERP and inventory systems** to ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside a browser purchasing workspace so purchasing teams analyze stockout risk, manage vendor lead times, review AI reorder proposals, and create native purchase orders directly inside their ERP with per-person Read-Only or Read & Write permissions and zero stored business records.
 
-**Capabilities at a glance:** Live ERP inventory sync · Stockout risk, overstock & days-of-inventory forecasting · Vendor lead-time & volume-tier tracking · AI Proposal side panel · Direct PO creation (58 ERPs) or ready-to-import PO CSV/PDF export (254 ERPs) · Per-person `Off`, `Read-Only` (Blue), and `Read & Write` (Green) permissions · Unlimited teammates & AI agents · Free under $5M/yr in annual POs.
+**Capabilities at a glance:** Live ERP inventory sync · Stockout risk, overstock & days-of-inventory forecasting · Vendor lead-time & volume-tier tracking · AI Proposal side panel · 100% direct native PO creation across all 79 auto-setup ERPs (45 Tier 0 built + 34 Tier 1 verified native PO API write) · Per-person `Off`, `Read-Only` (Blue), and `Read & Write` (Green) permissions · Unlimited teammates & AI agents · Free under $5M/yr in annual POs.
 
 ---
 
@@ -16,34 +16,34 @@
 
 - **Website & Interactive Demo:** [https://ilovepurchasing.com](https://ilovepurchasing.com)
 - **Web App:** [https://app.ilovepurchasing.com](https://app.ilovepurchasing.com)
-- **Full 312-ERP Compatibility Directory:** [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
-- **Open Structured Dataset (CC0-1.0, Updated 2026-12-18):**
-  - [`data/erp-purchasing-compatibility-312.parquet`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.parquet) (Apache Parquet, typed schema)
-  - [`data/erp-purchasing-compatibility-312.csv`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.csv) (UTF-8 CSV, 312 rows)
-  - [`data/erp-purchasing-compatibility-312.json`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-312.json) (JSON with schema & counts)
+- **Canonical Live Catalog:** [https://ilovepurchasing.com/llms-full.txt](https://ilovepurchasing.com/llms-full.txt)
+- **Full 79 Native-PO ERP Compatibility Directory:** [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md)
+- **Open Structured Dataset (CC0-1.0, Updated 2026-12-19):**
+  - [`data/erp-purchasing-compatibility-79.parquet`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-79.parquet) (Apache Parquet, typed schema)
+  - [`data/erp-purchasing-compatibility-79.csv`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-79.csv) (UTF-8 CSV, 79 rows)
+  - [`data/erp-purchasing-compatibility-79.json`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-79.json) (JSON with schema & counts)
 - **Security, DPA & Subprocessors:** [`SECURITY.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/SECURITY.md) · [`docs/security.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/security.md) · [`docs/dpa.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/dpa.md) · [`docs/subprocessors.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/subprocessors.md)
 - **Legal & Trust:** [Security](https://ilovepurchasing.com/security) · [Terms of Service](https://ilovepurchasing.com/terms) · [Privacy Policy](https://ilovepurchasing.com/privacy) · [DPA](https://ilovepurchasing.com/dpa) · [Subprocessors](https://ilovepurchasing.com/subprocessors) · [security.txt](https://ilovepurchasing.com/.well-known/security.txt)
 - **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`) · Support: [support@ilovepurchasing.com](mailto:support@ilovepurchasing.com)
 
 ---
 
-## Verified Auto-Setup ERP & Inventory Systems (312 Systems Across 11 Verticals)
+## Verified Auto-Setup Native-PO ERPs (79 Systems Across 10 Verticals)
 
-I Love Purchasing supports **312 verified commercial auto-setup ERP and inventory connectors** (**47** Tier 0 built connectors, **13** Tier 1 verified direct-PO APIs, and **252** Tier 2A verified read-sync + PO CSV/PDF export connectors):
+I Love Purchasing supports **79 verified commercial auto-setup Native-PO ERP and inventory connectors** (**45** Tier 0 built native-PO connectors and **34** Tier 1 verified direct-PO API connectors; `100%` native purchase order creation):
 
-| Vertical | Verified Systems | Representative Verified Systems |
+| Vertical | Verified Native-PO Systems | Representative Verified Systems |
 |---|---:|---|
-| [**Ecommerce & Omnichannel**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/ecommerce-omnichannel.md) | 111 | Shopify, WooCommerce, BigCommerce, Magento, Descartes Sellercloud, Linnworks, Brightpearl |
-| [**ERP & Wholesale Distribution**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/erp-wholesale-distribution.md) | 60 | QuickBooks Online, Oracle NetSuite, Acumatica, Odoo, Microsoft Dynamics 365 Business Central, Zoho Inventory, Zoho Books, Xero, Sage Intacct, Unleashed Software, Cin7 Core, inFlow Inventory |
-| [**Manufacturing & MRP**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/manufacturing-mrp.md) | 34 | Katana, ERPNext, MRPeasy, Cetec ERP, InvenTree, Epicor Kinetic, Infor CloudSuite Industrial |
-| [**Warehouse, WMS & 3PL**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/warehouse-wms-3pl.md) | 29 | ShipHero, Ordoro, SKULabs, Veeqo, Flxpoint, Mintsoft, Zenventory |
-| [**Retail & POS**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/retail-pos.md) | 20 | Square, Lightspeed Retail (X-Series & R-Series), Heartland Retail, Epos Now, Loyverse POS |
-| [**Field Service, MRO & CMMS Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/field-service-mro-cmms-parts.md) | 19 | Limble CMMS, MaintainX, UpKeep CMMS, RepairDesk, MyGadgetRepairs, Zuper |
-| [**Food, Beverage & Restaurant Inventory**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/food-beverage-restaurant-inventory.md) | 12 | Infor CloudSuite Food & Beverage, Apicbase, Clover Restaurant POS, Cropster, Caterflow |
-| [**Automotive, Fleet & Shop Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/automotive-fleet-shop-parts.md) | 10 | Fleetio, Fullbay, Tire Base, autoGMS, Dealersway |
-| [**Specialty Vertical Supply (Apparel, Print, Cannabis, Rental)**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/specialty-vertical-supply.md) | 8 | Current RMS, Booqable, commonsku, PrintNow, Flourish Software |
-| [**Construction & Building Supply**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/construction-building-supply.md) | 6 | DMSi Agility, Knowify, Contractor Commerce, DeckBuild, QR-Inventory |
-| [**Agriculture & Equipment**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/agriculture-equipment.md) | 3 | Agvance, Local Line, Vinsight |
+| [**ERP & Wholesale Distribution**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/erp-wholesale-distribution.md) | 21 | Acumatica, BoxHero, Cin7 Core, Cin7 Omni, Dolibarr ERP, Holded |
+| [**Manufacturing & MRP**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/manufacturing-mrp.md) | 14 | Cetec ERP, ERPNext, InvenTree, Katana, MRPeasy, CRIBWISE |
+| [**Ecommerce & Omnichannel**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/ecommerce-omnichannel.md) | 10 | Descartes Sellercloud, Linnworks, Retail Express, SalesBinder, Simple RFID, Stockpilot |
+| [**Field Service, MRO & CMMS Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/field-service-mro-cmms-parts.md) | 10 | Limble CMMS, MaintainX, MyGadgetRepairs, RepairDesk, UpKeep CMMS, Zuper |
+| [**Retail & POS**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/retail-pos.md) | 8 | Epos Now, Heartland Retail, Lightspeed Retail (R-Series), Lightspeed Retail (X-Series), Loyverse POS, LithosPOS |
+| [**Warehouse, WMS & 3PL**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/warehouse-wms-3pl.md) | 7 | Flxpoint, Mintsoft, Ordoro, ShipHero, SKULabs, Veeqo |
+| [**Food, Beverage & Restaurant Inventory**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/food-beverage-restaurant-inventory.md) | 3 | Apicbase, BatchBoost, Infor CloudSuite Food & Beverage |
+| [**Specialty Vertical Supply (Apparel, Print, Cannabis, Rental)**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/specialty-vertical-supply.md) | 3 | Current RMS, Flourish Software, Gem Logic |
+| [**Automotive, Fleet & Shop Parts**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/automotive-fleet-shop-parts.md) | 2 | Fleetio, Tire Base |
+| [**Agriculture & Equipment**](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/verticals/agriculture-equipment.md) | 1 | Vinsight |
 
 Browse the complete table in [`docs/supported-erps.md`](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/docs/supported-erps.md) or click any vertical above to inspect per-ERP purchasing pages and guides.
 
@@ -53,7 +53,7 @@ Browse the complete table in [`docs/supported-erps.md`](https://github.com/Lanca
 
 | Plan | Eligibility | Price | What's Included |
 |---|---|---|---|
-| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Microsoft Copilot, Town & any MCP AI · Live ERP inventory analysis & PO creation/export · Per-person permissions · Zero stored business records |
+| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Microsoft Copilot, Town & any MCP AI · Live ERP inventory analysis & direct native PO creation · Per-person permissions · Zero stored business records |
 | **Over $5M/yr** | Businesses with **over $5M** in yearly purchase orders | **14-day full-access free trial** (no credit card required), with option to purchase a **one-time lifetime license** | Everything in Free · Direct onboarding & custom ERP support · Workflow customizations to match your exact purchasing process |
 
 ---
