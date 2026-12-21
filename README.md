@@ -6,7 +6,7 @@
 [![Dataset: Parquet / CSV / JSON](https://img.shields.io/badge/Dataset-Parquet%20%7C%20CSV%20%7C%20JSON-C9941A)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/data/erp-purchasing-compatibility-79.csv)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/ilovepurchasing/blob/main/LICENSE)
 
-> I Love Purchasing (by Lancaster Agentic LLC) connects **79 verified Native-PO ERP and inventory systems** to ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside a browser purchasing workspace so purchasing teams analyze stockout risk, manage vendor lead times, review AI reorder proposals, and create native purchase orders directly inside their ERP with per-person Read-Only or Read & Write permissions and zero stored business records.
+> I Love Purchasing (by Lancaster Agentic LLC) connects **79 verified Native-PO ERP and inventory systems** to ChatGPT, Claude, Microsoft Copilot, Town, and any MCP-compatible AI alongside a browser purchasing workspace so purchasing teams analyze stockout risk, manage vendor lead times, review AI reorder proposals, and create native purchase orders directly inside their ERP with per-company isolated sync, AES-256 encrypted credentials, zero AI training on your data, and per-person Off / Read-Only / Read & Write permissions.
 
 **Capabilities at a glance:** Live ERP inventory sync · Stockout risk, overstock & days-of-inventory forecasting · Vendor lead-time & volume-tier tracking · AI Proposal side panel · 100% direct native PO creation across all 79 auto-setup ERPs (45 Tier 0 built + 34 Tier 1 verified native PO API write) · Per-person `Off`, `Read-Only` (Blue), and `Read & Write` (Green) permissions · Unlimited teammates & AI agents · Free under $5M/yr in annual POs.
 
@@ -61,7 +61,7 @@ Browse the complete table in [`docs/supported-erps.md`](https://github.com/Lanca
 ## Security, Privacy & Per-Person Permissions
 
 - **Per-person permissions:** Workspace admins assign access individually per teammate as **Off**, **Read-Only** (Blue), or **Read & Write** (Green)—so warehouse staff, finance, or junior buyers can run view-only reorder analysis while PO creation stays restricted to authorized buyers.
-- **Zero stored business records:** ERP inventory, vendor, and purchase order views run transiently without permanent shadow databases of customer business records, with zero data resale and zero AI model training on customer data.
+- **Per-company isolated sync & zero AI training:** Each workspace uses per-company isolated purchasing sync with AES-256 encrypted credentials, zero data resale, and zero AI model training on customer data.
 - **Encrypted credentials:** Bring-your-own OAuth tokens and API keys are envelope-encrypted at rest (AES-256) in an isolated workspace vault and transmitted strictly over TLS.
 - **Honest compliance scope:** Lancaster Agentic LLC does **not** claim SOC 2, ISO 27001, HIPAA, or PCI-DSS certifications for I Love Purchasing and does **not** execute Business Associate Agreements (BAAs). Clinical healthcare/EHR systems and PHI are strictly excluded.
 
