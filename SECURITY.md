@@ -24,7 +24,7 @@ We acknowledge vulnerability reports promptly and work to verify and remediate c
 
 1. **Granular Per-Person Permissions:** Workspace administrators assign each teammate **Off**, **Read-Only** (Blue), or **Read & Write** (Green) permissions per connected ERP or inventory workspace.
 2. **Envelope-Encrypted Credentials:** Bring-your-own OAuth tokens and API keys are encrypted in transit via TLS and envelope-encrypted at rest (AES-256) inside isolated workspace vaults.
-3. **Zero Stored Permanent Business Records:** Inventory, vendor, and purchase order workflows run against connected systems transiently without maintaining permanent shadow databases of customer ERP records, and customer data is never sold or used to train machine-learning models.
+3. **Per-Company Isolated Sync & Zero AI Training:** Inventory, sales history, vendor, and purchase order sync data is isolated per company for fast purchasing forecasts; customer data is never sold or used to train machine-learning models.
 4. **Strict Tenant Isolation & Disconnection Control:** Workspaces are isolated at the application and database layer; customers can disconnect integrations, revoke OAuth grants, or delete workspaces at any time.
 
 ---
