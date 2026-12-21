@@ -19,7 +19,7 @@ I Love Purchasing is offered strictly to businesses for commercial or organizati
 
 - **Workspace & Account Administration Data:** Work email addresses, organization name, team roles, per-person permission settings (`Off`, `Read-Only`, `Read & Write`), authentication state, and audit metadata.
 - **Encrypted Customer Credentials:** Customer-supplied OAuth tokens and API keys sealed at rest using AES-256 envelope encryption inside the workspace vault.
-- **Transient ERP Processing:** Inventory levels, sales history, vendor records, lead times, and purchase order drafts processed transiently to render purchasing views and create or export purchase orders directed by the Customer. Lancaster Agentic LLC does not maintain permanent shadow databases of business records, does not sell customer data, and does not train machine-learning models on connected business records.
+- **Per-Company Isolated ERP Sync Data:** Inventory levels, sales history, vendor records, lead times, and purchase order data synchronized into per-company isolated storage on our purchasing server to power forecasting views and create purchase orders directed by the Customer. Lancaster Agentic LLC enforces tenant isolation, does not sell customer data, and does not train machine-learning models on connected business records.
 
 ---
 
