@@ -20,10 +20,10 @@ Administrators can grant warehouse managers, finance teams, or junior buyers **R
 
 ---
 
-## 2. Encrypted Credentials & Zero Stored Business Records
+## 2. Encrypted Credentials & Per-Company Isolated Sync
 
 - **Customer-Controlled Credentials (BYO OAuth & API Keys):** Organizations connect their own ERP accounts via OAuth 2.0/2.1 or customer-supplied API credentials. Credentials are transmitted exclusively over TLS and envelope-encrypted at rest (AES-256) inside our Convex-backed workspace vault.
-- **Zero Permanent Shadow Databases:** I Love Purchasing processes inventory, vendor, and purchase order workflows transiently to display live purchasing views and create or export purchase orders you direct. We do not maintain permanent shadow databases of your business records, do not sell customer data, do not use customer data for advertising, and do not train machine-learning models on connected business records.
+- **Per-Company Isolated Sync & Zero AI Training:** I Love Purchasing maintains isolated per-company sync copies of ERP inventory, sales history, vendor, and open purchase order data on our purchasing server so forecasting and reorder analysis run quickly. We enforce strict tenant isolation, do not sell customer data, do not use customer data for advertising, and do not train machine-learning models on connected business records.
 - **Immediate Revocation:** Workspace administrators can disconnect an ERP integration or close a workspace at any time. Static API keys should also be rotated or revoked directly inside the third-party ERP's settings upon disconnection.
 
 ---
