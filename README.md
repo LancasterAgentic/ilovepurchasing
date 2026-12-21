@@ -53,7 +53,7 @@ Browse the complete table in [`docs/supported-erps.md`](https://github.com/Lanca
 
 | Plan | Eligibility | Price | What's Included |
 |---|---|---|---|
-| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Microsoft Copilot, Town & any MCP AI · Live ERP inventory analysis & direct native PO creation · Per-person permissions · Zero stored business records |
+| **Free** | Businesses with **$5M or less** in yearly purchase orders | **$0** (no credit card required, no per-seat fees) | Unlimited teammates and seats · ChatGPT, Claude, Microsoft Copilot, Town & any MCP AI · Live ERP inventory analysis & direct native PO creation · Per-person permissions · Per-company isolated sync & zero AI training |
 | **Over $5M/yr** | Businesses with **over $5M** in yearly purchase orders | **14-day full-access free trial** (no credit card required), with option to purchase a **one-time lifetime license** | Everything in Free · Direct onboarding & custom ERP support · Workflow customizations to match your exact purchasing process |
 
 ---
